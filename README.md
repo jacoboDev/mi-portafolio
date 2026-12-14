@@ -1,29 +1,23 @@
-# 🚀 AI-Driven Portfolio | Jacobo Pereira
+# Portafolio de Jacobo Pereira
 
-Este repositorio contiene el código de mi portafolio profesional. Como **Ingeniero Informático especializado en IA y Big Data**, mi enfoque principal es el backend y la ingeniería de datos. Para el desarrollo de este frontend, he utilizado un flujo de trabajo optimizado mediante **Inteligencia Artificial Generativa (Gemini)**.
+Web personal de Jacobo Pereira, analista funcional e ingeniero de IA desde Valencia: diseño de sistemas e integración de LLMs, con backend en Python/FastAPI y base sólida en Java.
 
+## Qué contiene
 
+- `index.html`: página principal con perfil, especialidades, proyectos, formación, experiencia y contacto.
+- `img/`: activos gráficos del sitio.
 
-## 🛠️ Tech Stack & Herramientas
-* **Core:** HTML5, Tailwind CSS, JavaScript.
-* **Efectos:** Particles.js, AOS (Animate On Scroll).
-* **Desarrollo:** AI-Assisted Development (Prompt Engineering para UI/UX).
-* **Despliegue:** GitHub Pages.
+## Proyectos enlazados
 
-## 🤖 El enfoque "AI-First"
-En lugar de invertir decenas de horas en diseño CSS tradicional, he actuado como **Orquestador de IA**, guiando la generación de componentes y la resolución de problemas técnicos (como el scroll-locking y la optimización de activos WebP) mediante prompts iterativos. 
+- [Analizador de CV con IA](https://github.com/jacoboDev/hello-world-gemini): Next.js/TypeScript y microservicio FastAPI analizando CV en PDF con Gemini, con Supabase y Docker Compose.
+- [Backend de IA con FastAPI](https://github.com/jacoboDev/backend_ia_fastapi): API REST que integra OpenAI y Gemini, desplegada en Render.
 
-Este proyecto demuestra mi capacidad para:
-1.  **Integrar herramientas de IA** en el ciclo de vida del desarrollo.
-2.  **Traducir lógica de negocio** a implementaciones visuales funcionales.
-3.  **Gestionar Git/GitHub** de forma efectiva para despliegues rápidos.
+## Stack del sitio
 
-## 📂 Estructura del Proyecto
-* `index.html`: Página principal con el Hero y Especialidades.
-* `proyectos/`: Directorio con el detalle técnico de cada solución de IA.
-* `img/`: Activos optimizados en formato Next-Gen (.webp).
+HTML5, Tailwind CSS y JavaScript, con Particles.js y AOS para los efectos. Despliegue en GitHub Pages. Uso herramientas de IA como apoyo al desarrollo.
 
-## 📬 Contacto
-¿Interesado en pipelines de datos o modelos de ML?
-- **LinkedIn:** <a href="https://linkedin.com/in/jacobo-pereira-" target="_blank">Jacobo Pereira</a>
-- **Email:** [jacobo.develop@gmail.com](mailto:jacobo.develop@gmail.com)
+## Contacto
+
+- Email: jacobo.develop@gmail.com
+- LinkedIn: https://linkedin.com/in/jacobo-pereira-
+- GitHub: https://github.com/jacoboDev
