@@ -1,6 +1,8 @@
-# Portafolio de Jacobo Pereira
+# Portafolio de Jacobo Pereira Lacomba
 
-Web personal de Jacobo Pereira, analista funcional e ingeniero de IA desde Valencia: diseño de sistemas e integración de LLMs, con backend en Python/FastAPI y base sólida en Java.
+**Web en vivo:** https://jacoboDev.github.io/mi-portafolio/
+
+Web personal de Jacobo Pereira Lacomba, analista funcional e ingeniero de IA desde Valencia: diseño de sistemas e integración de LLMs, con backend en Python/FastAPI y base sólida en Java.
 
 ## Qué contiene
 
@@ -19,5 +21,5 @@ HTML5, Tailwind CSS y JavaScript, con Particles.js y AOS para los efectos. Despl
 ## Contacto
 
 - Email: jacobo.develop@gmail.com
-- LinkedIn: https://linkedin.com/in/jacobo-pereira-
+- LinkedIn: https://linkedin.com/in/jacobo-pereira-lacomba
 - GitHub: https://github.com/jacoboDev
